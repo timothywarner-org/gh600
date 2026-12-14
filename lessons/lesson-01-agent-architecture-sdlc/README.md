@@ -34,7 +34,7 @@ Each objective is word for word from the course outline. Under it are the study 
 
 ## Hands-on practice
 
-Lab files for this lesson arrive when the lesson publishes. Its [`demos/`](demos/) page will list them in run order, and the files will live in [`lab/`](../../lab/). Do the [one-time lab setup](../../lab/README.md) now, so you're ready when they land.
+This lesson's lab files are in [`lab/lesson-01-agent-architecture-sdlc/`](../../lab/lesson-01-agent-architecture-sdlc/). Its [`demos/`](demos/) page walks each exercise in order, with the tier it needs. Do the [one-time lab setup](../../lab/README.md) first.
 
 Copilot agents rarely produce the same wording twice, so your results will read differently from the video. Look for the same outcome: the plan, the branch, the pull request, the blocked action, or the log entry.
 
