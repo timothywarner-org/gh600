@@ -4,6 +4,13 @@ All notable changes to this course companion repository are tracked here. This p
 
 ## [Unreleased]
 
+### Added (2026-12-13, Lesson 1 lab)
+- `lab/lesson-01-agent-architecture-sdlc/`: the vague and contract issue texts, the implementation-planner agent profile, the Copilot CLI plan gate script, and a status script and a reset for your Pit Crew fork.
+- `lessons/lesson-01-agent-architecture-sdlc/demos/README.md`: three exercises that follow the lesson's demos, each with its tier.
+
+### Changed (2026-12-13)
+- `lab/README.md`: Lesson 1's files have landed. The plans note adds Copilot Student and cites the plans table for Copilot Free, and the costs note now names AI credits.
+
 ### Added (2026-11-14, scaffold)
 - README with the course outline, exam facts, skills measured, setup, and study approach.
 - `lessons/`: one folder per lesson. Each README carries the lesson title and learning objectives word for word from the course outline, the study guide skills each objective serves, setup notes, and GitHub Docs links. Each `demos/` page is ready for that lesson's lab files.
