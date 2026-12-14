@@ -1,6 +1,6 @@
 # Lab files
 
-Lab files arrive lesson by lesson, as each lesson publishes. Nothing in this folder runs yet, so this page covers what the lab will hold and what you can set up today.
+Lab files arrive lesson by lesson, as each lesson publishes. Lesson 1's files are in [`lesson-01-agent-architecture-sdlc/`](lesson-01-agent-architecture-sdlc/), and [its exercise page](../lessons/lesson-01-agent-architecture-sdlc/demos/README.md) walks them in order. This page covers what the lab holds and what to set up first.
 
 ## What the lab will hold
 
@@ -20,7 +20,7 @@ Use an account you control. [Creating an account on GitHub](https://docs.github.
 
 ### 2. A paid GitHub Copilot plan
 
-Copilot cloud agent, which several lessons use, is available on all paid Copilot plans: Copilot Pro, Copilot Pro+, and Copilot Max for individuals, and Copilot Business and Copilot Enterprise for organizations. Copilot Free doesn't include Copilot in the cloud. On Copilot Business and Copilot Enterprise, an administrator turns on Copilot cloud agent through policy before you can use it.
+Copilot cloud agent, which several lessons use, is available on all paid Copilot plans: Copilot Pro, Copilot Pro+, and Copilot Max for individuals, and Copilot Business and Copilot Enterprise for organizations. Copilot Student includes it too. GitHub's plans table lists Copilot in the cloud as not included in Copilot Free ([Plans for GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans), checked December 13, 2026). On Copilot Business and Copilot Enterprise, an administrator turns on Copilot cloud agent through policy before you can use it.
 
 Sources: [Plans for GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans) and [Managing GitHub Copilot policies as an individual subscriber](https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies), checked November 14, 2026.
 
@@ -64,7 +64,7 @@ At the `gh auth login` prompts, choose **GitHub.com** and follow the steps on sc
 
 ## Costs
 
-Copilot cloud agent uses GitHub Actions compute and your Copilot plan's usage allowance for each session (GitHub Docs, checked November 14, 2026). Set a budget for your account or organization before the labs arrive. [GitHub billing documentation](https://docs.github.com/en/billing) covers budgets and spending.
+Each Copilot cloud agent session uses AI credits, and its cloud or GitHub Actions compute draws on your account's monthly allowance ([GitHub AI credits](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing#what-are-github-ai-credits) and [Copilot on GitHub.com](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github), checked December 13, 2026). Set a budget for your account or organization before the labs arrive. [GitHub billing documentation](https://docs.github.com/en/billing) covers budgets and spending.
 
 ## Fictional data
 
